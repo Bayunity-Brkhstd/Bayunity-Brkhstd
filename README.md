@@ -76,20 +76,6 @@ I bridge the gap between **low-level systems performance**, **modern fullstack w
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
-#### **Creative, 3D & Multimedia Arsenal**
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![CorelDRAW](https://img.shields.io/badge/CorelDRAW-69B53B?style=for-the-badge&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
-![Cinema 4D](https://img.shields.io/badge/Cinema_4D-011A6A?style=for-the-badge&logoColor=white)
-![Adobe After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=black)
-![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=black)
-![CapCut](https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logoColor=white)
-![FL Studio](https://img.shields.io/badge/FL_Studio-FF6600?style=for-the-badge&logoColor=white)
-![Adobe Audition](https://img.shields.io/badge/Audition-9999FF?style=for-the-badge&logo=adobeaudition&logoColor=black)
-![FigCraft](https://img.shields.io/badge/FigCraft-0ACF83?style=for-the-badge&logo=figma&logoColor=white)
-![VectorCraft](https://img.shields.io/badge/VectorCraft-E04F33?style=for-the-badge&logoColor=white)
-![ArtCraft](https://img.shields.io/badge/ArtCraft-4F75FF?style=for-the-badge&logoColor=white)
 
 ---
 
