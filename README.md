@@ -82,13 +82,12 @@ I bridge the gap between **low-level systems performance**, **modern fullstack w
 ### 📊 GitHub Stats & Analytics
 
 <div align="center">
-  <!-- Main Profile Summary Card (Custom Slate & Sky Blue Theme) -->
-  <img src="https://vercel.app" alt="GitHub Profile Details" />
+  <img src="https://githubusercontent.com" alt="GitHub Profile Details" />
   <br/>
-  <!-- Top Languages & Productive Time Side-by-Side -->
-  <img src="https://vercel.app" alt="Repos per Language" />
-  <img src="https://vercel.app" alt="Productive Time" />
+  <img src="https://githubusercontent.com" alt="Repos per Language" />
+  <img src="https://githubusercontent.com" alt="Stats" />
 </div>
+
 
 ---
 
