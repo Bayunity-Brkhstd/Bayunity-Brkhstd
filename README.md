@@ -82,13 +82,12 @@ I bridge the gap between **low-level systems performance**, **modern fullstack w
 ### 📊 GitHub Stats & Analytics
 
 <div align="center">
-
-![GitHub Profile Details](https://githubusercontent.com)
-<br/>
-![Repos per Language](https://githubusercontent.com)
-![Stats](https://githubusercontent.com)
-
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub Profile Details" />
+  <br/>
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per Language" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" />
 </div>
+
 
 
 
