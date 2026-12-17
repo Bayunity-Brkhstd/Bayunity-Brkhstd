@@ -76,6 +76,22 @@ I bridge the gap between **low-level systems performance**, **modern fullstack w
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
+---
+
+
+### 📊 GitHub Stats & Analytics
+
+<div align="center">
+  <!-- Main Profile Summary Card (Custom Slate & Sky Blue Theme) -->
+  <img src="https://vercel.app" alt="GitHub Profile Details" />
+  <br/>
+  <!-- Top Languages & Productive Time Side-by-Side -->
+  <img src="https://vercel.app" alt="Repos per Language" />
+  <img src="https://vercel.app" alt="Productive Time" />
+</div>
+
+---
+
 
 ---
 
